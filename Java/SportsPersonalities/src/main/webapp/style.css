@@ -1,0 +1,461 @@
+@charset "UTF-8";
+
+/* ==============================
+   BASIC RESET
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+/* ==============================
+   BODY
+============================== */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #e5f6d2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: #555;
+}
+
+/* ==============================
+   UPDATE FORM CONTAINER
+============================== */
+
+.update-container {
+    width: 320px;
+
+    margin-top: 70px;
+
+    background: white;
+
+    padding: 18px 20px 20px;
+
+    border-radius: 7px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ==============================
+   DELETE FORM CONTAINER
+============================== */
+
+.delete-container {
+    width: 320px;
+
+    margin-top: 70px;
+
+    background: white;
+
+    padding: 18px 20px 20px;
+
+    border-radius: 7px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ==============================
+   FORM CARD
+============================== */
+
+.page-card {
+    width: 320px;
+
+    background: #ffffff;
+
+    padding: 16px 14px 14px;
+
+    border-radius: 7px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ==============================
+   HEADING
+============================== */
+
+h1,
+h2 {
+    margin: 0 0 12px;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #555;
+}
+
+/* Remove old underline */
+
+h1::after,
+h2::after {
+    display: none;
+}
+
+/* ==============================
+   FORM
+============================== */
+
+form {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+/* ==============================
+   LABEL
+============================== */
+
+label {
+    display: block;
+
+    margin-top: 5px;
+    margin-bottom: 2px;
+
+    font-size: 9px;
+
+    font-weight: 500;
+
+    color: #666;
+}
+
+/* ==============================
+   INPUT
+============================== */
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+
+    height: 24px;
+
+    padding: 4px 6px;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 4px;
+
+    background: #f7f7f7;
+
+    color: #555;
+
+    font-size: 9px;
+
+    outline: none;
+}
+
+/* ==============================
+   INPUT FOCUS
+============================== */
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    background: #ffffff;
+
+    border-color: #80c783;
+
+    box-shadow: 0 0 0 2px rgba(100, 200, 120, 0.12);
+}
+
+/* ==============================
+   SUBMIT
+============================== */
+
+input[type="submit"] {
+    width: 100%;
+
+    height: 25px;
+
+    margin-top: 10px;
+
+    border: none;
+
+    border-radius: 4px;
+
+    background: #6ac878;
+
+    color: white;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #55b967;
+}
+
+/* ==============================
+   SHOW PLAYER DETAILS BUTTON
+============================== */
+
+button.show-player-btn {
+    display: block !important;
+
+    width: 120px !important;
+
+    height: 30px;
+
+    margin: 12px auto 0 !important;
+
+    padding: 6px 10px;
+
+    border: none !important;
+
+    border-radius: 4px;
+
+    background-color: #5b9bd5 !important;
+
+    color: white !important;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 10px !important;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+
+button.show-player-btn:hover {
+    background-color: #4a8bc2 !important;
+}
+
+/* Link inside button */
+
+button.show-player-btn a {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    color: white !important;
+
+    text-decoration: none;
+
+    line-height: 18px;
+}
+
+button.show-player-btn:hover a {
+    color: white !important;
+}
+
+/* ==============================
+   BUTTON ROW
+============================== */
+
+.btn-row {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 25px;
+}
+
+/* ==============================
+   BUTTONS BELOW TABLE
+============================== */
+
+.btn-row button:not(.show-player-btn) {
+    width: 120px;
+
+    padding: 7px 10px;
+
+    margin: 0;
+
+    border: none;
+
+    border-radius: 4px;
+
+    background: #5b9bd5;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Hover */
+
+.btn-row button:not(.show-player-btn):hover {
+    background: #4a8bc2;
+}
+
+/* ==============================
+   DELETE BUTTON
+============================== */
+
+.btn-danger {
+    background: #e45b5b !important;
+}
+
+.btn-danger:hover {
+    background: #d64545 !important;
+}
+
+/* ==============================
+   STATUS MESSAGE
+============================== */
+
+.status-message {
+    text-align: center;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    color: #4caf68;
+
+    margin: 7px 0;
+}
+
+.status-message.error {
+    color: #e05252;
+}
+
+/* ==============================
+   PLAYERS DETAILS TABLE
+============================== */
+
+table {
+    width: 80%;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    border-collapse: collapse;
+
+    background: #ffffff;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+}
+
+/* ==============================
+   TABLE HEADER AND DATA
+============================== */
+
+th,
+td {
+    border: 1px solid #d0d0d0;
+
+    padding: 9px 12px;
+
+    text-align: center;
+
+    font-size: 12px;
+}
+
+/* ==============================
+   TABLE HEADER
+============================== */
+
+th {
+    background: #5b9bd5;
+
+    color: white;
+
+    font-weight: 600;
+}
+
+/* ==============================
+   TABLE DATA
+============================== */
+
+td {
+    background: #ffffff;
+
+    color: #555;
+}
+
+/* ==============================
+   ALTERNATE ROWS
+============================== */
+
+tr:nth-child(even) td {
+    background: #f5f8f5;
+}
+
+/* ==============================
+   TABLE HOVER
+============================== */
+
+tr:hover td {
+    background: #eef7e9;
+}
+
+/* ==============================
+   TABLE HEADING
+============================== */
+
+h2 {
+    text-align: center;
+
+    color: #444;
+
+    font-size: 16px;
+
+    margin-top: 0;
+
+    margin-bottom: 18px;
+}
+
+/* Remove heading underline */
+
+h2::after {
+    display: none;
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 600px) {
+
+    .page-card {
+        width: 300px;
+    }
+
+}

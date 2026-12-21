@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays in Java Script</title>
+</head>
+<body>
+    <h1>Arrays in js</h1>
+    <script>
+//         // 1st way of creating array
+//         let arr = [100,200,300,400];
+// //        document.write(arr+"<br>");
+        
+//         // 2nd way 
+//         let num = new Array(10,20,30,40,50);
+// //        document.write(num+"<br>")
+
+//         //in javascript we can pass different types data in array
+//         let array1 = [10,20,30,'Hello',"Good Morning",true,20.25];
+//         // document.write(array1+"<br>")
+
+//         // array1[1]=400;
+//         // document.write(array1+"<br>")
+
+//         // for(var i=0; i<array1.length; i++){
+//         //     document.write(array1[i]+"<br>")
+
+//         // }
+
+//         array1.push(1000); // Adding elements at last position
+//         array1.pop(); // removes last element position
+//         array1.shift(); // removes first element position
+//         array1.unshift(1000); // add element at the beginning of array
+
+
+//         document.write("Using For of Loop <br>")
+
+//         for(var ar of array1){
+//             document.write(ar+"<br>")
+
+//         }
+
+
+// task 1 -> create an array and removes the duplicate elements form array.
+        // let arr = [10, 20, 30, 20, 40, 10, 50, 30];
+
+        // let set = new Set(arr);
+        // let uniqueArr = [];
+
+        // for (let value of set) {
+        //     uniqueArr.push(value);
+        //     }
+
+        // document.write(uniqueArr);
+
+
+
+// task 2 -> sort the array in descending order.
+        // let arr = [10, 50, 20, 40, 30];
+
+        // arr.sort(function(a, b) {
+        //     return b - a;
+        // });
+
+        // document.write(arr);
+
+// task 3 -> create an array of numbers, and count the occurence of number
+        // give by user if number provided by user is not present the print -1.
+
+
+    let arr = [10, 20, 30, 20, 40, 20, 50, 10];
+
+    let num = Number(prompt("Enter a number: "));
+
+    let count = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+
+        if (arr[i] == num) {
+            count++;
+        }
+
+    }
+
+    if (count == 0) {
+        document.write("-1");
+    } else {
+        document.write("Occurrence of " + num + " = " + count);
+    }
+
+
+     </script>
+</body>
+</html>

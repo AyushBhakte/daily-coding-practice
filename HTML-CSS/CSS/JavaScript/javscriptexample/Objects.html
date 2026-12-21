@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects in JS</title>
+</head>
+<body>
+    <h1>Objects</h1>
+    <script>
+        // 1st way Object Literal
+        var employee = {
+            id : 1,
+            name : `Ram`,
+            salary : 5000
+        };
+
+        // 2nd way using new Object()
+        var student = new Object()
+        student.id = 2,
+        student.name = `Hanuman`,
+        student.email = `abc@gamil.com`
+        // student.city = `pune`
+
+        document.write(`<mark>Detail of Employee are</mark> <br> Id : ${employee.id}
+                       <br> Name : ${employee.name} <br> salary : ${employee.salary}`)
+        
+        document.write(`<br> <mark>Detail of Student are</mark> <br> Id : ${student['id']}
+                       <br> Name : ${student['name']} <br> salary : ${student['email']}`)
+
+        student.email=`hanuman@gamil.com`;
+        document.write(`<br> <mark>Detail of Student are</mark> <br> Id : ${student['id']}
+                       <br> Name : ${student['name']} <br> salary : ${student['email']}`)
+        
+        student.city=`Ayodhya`;
+        document.write(`<br> <mark>Detail of Student are</mark> <br> Id : ${student['id']}
+                       <br> Name : ${student['name']} <br> email : ${student['email']} <br> City : ${student['city']}`)
+        
+        
+        // delete.city=`Ayodhya`;
+        // document.write(`<br> <mark>Detail of Student are</mark> <br> Id : ${student['id']}
+        //                <br> Name : ${student['name']} <br> email : ${student['email']} <br> City : ${student['city']}`)
+        
+        // Function Within Object
+        var Welcome = {
+            name : `Abhimanyu`,
+            greet : function(){
+                document.write(`<strong>Good Morining <strong> ${this.name}`)
+            }
+        }
+
+        Welcome.greet();
+
+    </script>
+</body>
+</html>

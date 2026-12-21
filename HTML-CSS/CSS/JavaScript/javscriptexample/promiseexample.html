@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+            margin: 5px;
+        }
+
+        #result {
+            font-size: 25px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Check Student Result</h1>
+
+    <label for="marks">Enter your marks:</label>
+    <input type="number" id="marks" placeholder="Enter marks" min="0" max="100">
+
+    <button onclick="showResult()">Check Result</button>
+
+    <p id="result">Your result will appear here.</p>
+
+    <script>
+        function checkResult(marks) {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    if (marks >= 35) {
+                        resolve("Congratulations! You Passed.");
+                    } else {
+                        reject("Sorry! You Failed.");
+                    }
+                }, 3000);
+            });
+        }
+
+        function showResult() {
+            let input = document.getElementById("marks");
+            let result = document.getElementById("result");
+
+            if (input.value === "" || input.value < 0 || input.value > 100) {
+                result.textContent = "Please enter marks between 0 and 100.";
+                result.style.color = "red";
+                return;
+            }
+
+            let marks = Number(input.value);
+
+            result.textContent = "Checking result... Please wait.";
+            result.style.color = "black";
+
+            checkResult(marks)
+                .then((message) => {
+                    result.textContent = message;
+                    result.style.color = "green";
+                })
+                .catch((message) => {
+                    result.textContent = message;
+                    result.style.color = "red";
+                });
+        }
+    </script>
+
+</body>
+</html>

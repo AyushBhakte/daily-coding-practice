@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping</title>
+</head>
+<body>
+    <h1 id="heading">Online Shopping Store</h1>
+    
+    <h2 class="product">Mobile Phone</h2>
+    <p class="product">Price : 20,200 Rs</p>
+
+    <h2 class="product">Laptop</h2>
+    <p class="product">Price : 50,000 Rs</p>
+
+    <div id="offer">
+        <h2 >Special offer</h2>
+        <p>Get 10% discount on selected products</p>
+    </div>
+
+    <script>
+       //  getElmentById
+        let mheading = document.getElementById("heading");
+        console.log(mheading.innerText);
+        mheading.innerText="Welcome to Abc Online Store";
+
+
+        //getElemetsByClassName
+
+        let products = document.getElementsByClassName("product");
+        console.log("Number of products elemets : ",products.length);
+
+        products[0].style.fontSize = "30px";
+
+        //getElementsByTagName
+        let paragraphs = document.getElementsByTagName("p");
+        console.log("Numbers of Paragraphs: ",paragraphs.length);
+       
+       // querySelector
+        let firstproduct = document.querySelector(".product");
+        firstproduct.innerText = "Iphone18";
+
+        // querySelectorAll
+        let allproducts = document.querySelectorAll(".product");
+        console.log("All product elements : ", allproducts.length);
+
+        // innerHTML
+        let offer = document.getElementById("offer");
+            offer.innerHTML = "<p>flat <strong>20% off </strong> on selected products!</p>";
+
+        // Change background color
+        offer.style.backgroundColor= "lightgreen";
+        
+        // get content using innerText
+
+        console.log("Offer : ", offer.innerText);
+        
+
+    </script>
+
+</body>
+</html>

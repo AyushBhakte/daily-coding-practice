@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Hotel & Luxury Suites - Guest Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="brand">
+            <i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i>
+            <span>Sandeep</span> Hotel
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+            <li><a href="Registration.html"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+            <li><a href="rooms.html"><i class="fa-solid fa-bed"></i> Rooms & Suites</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Auth Centered Wrapper -->
+    <div class="auth-wrapper" style="background-image: url('images/hotel_hero.jpg'); background-size: cover; background-position: center; position: relative;">
+        <div style="position: absolute; inset: 0; background: rgba(10, 13, 20, 0.85);"></div>
+        
+        <div class="auth-card" style="position: relative; z-index: 10;">
+            <div class="auth-header">
+                <div style="font-size: 2.5rem; color: var(--accent-gold); margin-bottom: 0.5rem;">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+                <h2>Guest Portal Login</h2>
+                <p>Welcome back to Sandeep Hotel & Luxury Suites</p>
+            </div>
+
+            <!-- Login Form Posting to LoginServlet -->
+            <form action="login" method="post">
+                <div class="form-group">
+                    <label for="uname"><i class="fa-solid fa-user"></i> Username</label>
+                    <input type="text" id="uname" name="uname" class="form-control" placeholder="Enter username (e.g., sandeep)" required autocomplete="username">
+                </div>
+
+                <div class="form-group">
+                    <label for="pass"><i class="fa-solid fa-key"></i> Password</label>
+                    <input type="password" id="pass" name="pass" class="form-control" placeholder="Enter password (e.g., admin123)" required autocomplete="current-password">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fa-solid fa-right-to-bracket"></i> Sign In to Account
+                </button>
+            </form>
+
+            <div style="text-align: center; margin-top: 1.75rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.25rem;">
+                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                    Need a guest account? 
+                    <a href="Registration.html" style="font-weight: 600;">Register Here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sandeep Hotel & Luxury Suites. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

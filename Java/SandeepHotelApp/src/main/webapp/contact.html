@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Hotel - Contact Concierge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="brand">
+            <i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i>
+            <span>Sandeep</span> Hotel
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+            <li><a href="Registration.html"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+            <li><a href="rooms.html"><i class="fa-solid fa-bed"></i> Rooms & Suites</a></li>
+            <li><a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="max-width: 900px; margin-top: 2rem;">
+        <div class="glass-card">
+            <div style="text-align: center; margin-bottom: 2.5rem;">
+                <h1 style="color: var(--accent-gold); margin-bottom: 0.5rem;">Contact Concierge</h1>
+                <p style="color: var(--text-secondary);">We are at your service 24 hours a day, 7 days a week.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                <div style="background: rgba(10,13,20,0.6); padding: 1.75rem; border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.08);">
+                    <h3 style="color: #fff; margin-bottom: 1.25rem;">Reach Out</h3>
+                    
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1.25rem; align-items: center;">
+                        <i class="fa-solid fa-location-dot" style="color: var(--accent-gold); font-size: 1.2rem;"></i>
+                        <div>
+                            <strong style="display:block; color:#fff;">Address</strong>
+                            <span style="font-size:0.9rem; color: var(--text-secondary);">108 Grand Luxury Boulevard, Suite 500</span>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1.25rem; align-items: center;">
+                        <i class="fa-solid fa-phone" style="color: var(--accent-gold); font-size: 1.2rem;"></i>
+                        <div>
+                            <strong style="display:block; color:#fff;">Telephone</strong>
+                            <span style="font-size:0.9rem; color: var(--text-secondary);">+1 (800) 555-SANDEEP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="contact" method="post">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="Full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message / Request</label>
+                        <textarea id="message" name="message" class="form-control" rows="4" placeholder="How may we assist you?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sandeep Hotel & Luxury Suites. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

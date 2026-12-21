@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bom Methods</title>
+</head>
+<body>
+    <h1>BOM Methods</h1>
+    <script>
+            // window.alert("Good Morning")
+            // confirm("Do you want to continue")
+
+            // let result = confirm("Do you want to continue");
+            // if(result){
+            //     document.write("Let's continue with BOM");
+            // }
+            // else{
+            //     document.write("Let's Move another topic");
+            // }
+
+            // let name = prompt('Enter Your Name');
+            // if(name!==null && name!=""){
+            // document.write(`Welcome ${name}`)
+            // }
+            // else{
+            //     alert("Please Enter name")
+            // }
+
+            //open("https://www.youtube.com/","_blank"); //it will open new tab
+            //open("https://www.youtube.com/","_self"); //it will open in same tab
+
+           // let youtube = open("https://www.youtube.com/","_blank");//it will open new tab
+           // youtube.close();
+
+ let name = prompt("Enter your name:");
+    let age = prompt("Enter your age:");
+    let city = prompt("Enter your city:");
+
+    // Validation
+    if (name == null || name.trim() == "" ||
+        age == null || age.trim() == "" ||
+        city == null || city.trim() == "") {
+
+        alert("Please enter name, age, city");
+
+    } else {
+
+        let choice = prompt("Do you want to continue? (yes/no)");
+
+        if (choice != null && choice.toLowerCase() == "yes") {
+
+            document.write("<h2>User Information</h2>");
+            document.write("Name: " + name + "<br>");
+            document.write("Age: " + age + "<br>");
+            document.write("City: " + city);
+
+        } else {
+
+            alert("Operation cancelled");
+
+        }
+    }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Kannu ki chai Menu</title>
+
+<style type="text/css">
+body{
+background-color:rgb(255,150,200);
+font-family: Arial, sans-serif;
+}
+button{
+    padding: 8px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+
+}
+
+
+</style>
+</head>
+<body>
+
+	<h1>Kannu Ki Chai Special Menu</h1>
+
+	<form action="insert-menu" method="post">
+
+		<label for="item"> Enter Dish Name :</label> 
+		<input type="text" name="item"> <br><br>
+		
+		<label for="price"> Enter Price :</label> 
+		<input type="number" name="price"> <br><br>
+		
+		<label for="desc"> Enter Description :</label> 
+		<input type="text" name="desc"> <br>
+
+		<button type="submit">submit</button>
+
+	</form>
+	<br><br>
+<button>
+    <a href="view-menu">Show Menu</a>
+</button>
+</body>
+</html>

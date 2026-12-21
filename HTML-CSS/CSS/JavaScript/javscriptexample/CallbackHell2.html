@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Callback Hell Practical</h1>
+    <script>
+        function register(Callback) {
+            setTimeout(()=>{
+                console.log(`User Registered Successfully`)
+                Callback()
+            },2000)
+        }
+        function generateId(Callback) {
+            setTimeout(()=>{
+                console.log(`Id generated Successfully`)
+                Callback()
+            },2000)
+        }
+        function enroll(Callback) {
+            setTimeout(()=>{
+                console.log(`User enrolled Successfully`)
+                Callback()
+            },2000)
+        }
+        function sendNotification(Callback) {
+            setTimeout(()=>{
+                console.log(`Notification Sent to User`)
+                Callback()
+            },2000)
+        }
+
+        register(()=>{
+            generateId(()=>{
+                enroll(()=>{
+                let choice = confirm(
+                        "Do you want to send notification?"
+                    );
+
+                    if (choice) {
+                        sendNotification(() => {
+                            console.log("All Process Completed");
+                        });
+                    } else {
+                        console.log("Registration Cancelled");
+                    }
+
+                })
+            })
+        })
+    </script>
+</body>
+</html>

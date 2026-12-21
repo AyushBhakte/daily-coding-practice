@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DomObjects</title>
+</head>
+<body>
+    <h1>Welcome to DOM (Document Object Model)</h1>
+    <p id="para">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+         Dolore beatae laborum ducimus magnam fuga nostrum officiis 
+         consequuntur numquam. Ipsam quibusdam, fugiat 
+        eaque dolorem aliquid distinctio! Id ex exercitationem non quia.
+
+    </p>
+    <p class="greet">Hello</p>
+    
+    <p class="greet">Bye</p>
+    <p class="addition">20</p>
+    <p class="addition">30</p>
+    <p id=""result></p>
+   <h3 id="h3"></h3>
+
+   <script>
+    //     let paraContent = document.getElementById("para")
+    //     .innerText="This is First Para";//if we need to update 
+    //    // .innerText=""; //if you need to remove
+    
+    let paraContent = document.getElementById("para")//.innerHtml renders the tag also
+    //     .innerHTML="This <strong>is</strong> First Para";//if we need to update 
+       .innerHTML=""; //if you need to remove
+       
+    
+    console.log(paraContent);//if we need only one data or id 
+
+
+//        let greetings = document.getElementsByClassName("greet");
+//        console.log(greetings);//if we need multiple data use class 
+
+        let greetings = document.getElementsByClassName("greet");
+//        console.log(greetings[1].innerText="Hello World!");//if we only need sepecific data use. 
+//        document.getElementById("h3").innerText="This is h3 heading tag"
+
+        console.log(greetings[1].innerHTML="Hello World!");//if we only need sepecific data use. 
+        document.getElementById("h3").innerHTML="This is h3 heading tag"
+    
+        let p = document.getElementsByClassName("addition");
+        let num1 = Number(p[0].innerText);
+        let num2 = Number(p[1].innerText); 
+        document.getElementById("result").num1+num2;
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Task</h1>
+    <script>
+        function login(Callback) {
+            setTimeout(()=>{
+                console.log(`Login Successfull...`);
+                
+            },3000)
+        }
+
+                function profile(Callback) {
+                        setTimeout(()=>{
+                console.log(`Profile fetched.....`);
+                
+            },3000)
+        }
+                function salary(Callback) {
+                        setTimeout(()=>{
+                console.log('Salary Fetched....');
+                
+            },3000)
+        }
+                function performance(Callback) {
+                        setTimeout(()=>{
+                console.log('fetching performance stat');
+                
+            },3000)
+        }
+        login(()=>{
+                profile(()=>{
+                    salary(()=>{
+                        performance(()=>{
+
+                        })
+                    })
+                })
+            })
+        
+
+    </script>
+</body>
+</html>

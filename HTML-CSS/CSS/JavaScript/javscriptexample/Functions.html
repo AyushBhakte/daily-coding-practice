@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in JS</title>
+</head>
+<body>
+    <h1>Functions in JS</h1>
+    <script>
+
+    //    display();
+        function display(){
+            document.write("Good Morning....<br>")
+        }
+        display();
+
+        function greet(name){
+            document.write("Welcome "+name+"<br>")
+        }
+        greet("Alpesh");
+
+        function add(a,b){
+            return a+b;
+        }
+        var result = add(10,20);
+        
+        document.write(result)
+
+        let square = function(a,b){
+            return a * b;
+        }
+        document.write(square(10,5)+"<br>");
+
+        // function add(a,b){
+        //     return a*b;
+        // }
+        
+        let cube = (a)=>{
+            let c=5;
+            return a*c;
+        }
+        document.write(cube(2))
+    </script>
+</body>
+</html>

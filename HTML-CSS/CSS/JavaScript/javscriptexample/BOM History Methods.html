@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOM History Methods</title>
+</head>
+
+<body>
+
+    <h1>BOM History Methods</h1>
+    <h2>Home Page</h2>
+
+    <button>
+    <a href="pageA.html">Go to Page A</a>
+    </button>
+    <br><br>
+    
+    <button>
+    <a href="pageb.html">Go to Page B</a>
+    </button>
+    <br><br>
+
+    <button onclick="previous()">← Back</button>&nbsp; &nbsp;
+    <button onclick="forward()">Next →</button>
+
+    <script>
+
+        function previous() {
+            history.back();
+        }
+
+        function forward() {
+            history.forward();
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition And Animation</title>
+    <style>
+        h1{
+            text-align: center;
+            color: white;
+            text-shadow: 4px 4px 1px red,8px 8px 2px black;
+            font-size: 100px;
+
+        }
+        body{
+            background-color: burlywood;
+        }
+        div{
+            height: 100px;
+            width: 100px;
+            float: left;
+            margin: 50px;
+            padding: 50px;
+            font-size: xx-large;
+        }
+        #silk{
+            background-color: lightgoldenrodyellow;
+            color: darkviolet;
+            transition: ease-in-out 10s;
+
+        }
+        #silk:hover{
+            transform: rotate(45deg);
+        }
+        #kat{
+            background-color: lightyellow;
+            color: darkcyan;
+            transform: scale(0.5);
+             animation-name: change;
+            animation-duration: 10s;
+        }
+        #star{
+            background-color: lightgrey;
+            color: rgb(206, 9, 9);
+            transition: ease 5s;
+            animation-name: change;
+            animation-duration: 10s;
+        }
+        @keyframes change {
+/*            from{background-color: burlywood;font-family: cursive;}*/
+            0%{background-color: burlywood;margin-left: 20px; transform: rotate(45deg);}
+            25%{background-color: springgreen;margin-top: 100px; transform: rotate(45deg);}
+            50%{background-color: pink;margin-right: 30px; transform: rotate(90deg);}
+            75%{background-color: red;margin-bottom: 30px; transform: rotate(deg);}
+            100%{background-color: yellow;transform: rotate(360deg);}
+        }
+    </style>
+</head>
+<body>
+    <h1>Chocolates</h1>
+    <div id="silk">Dairy Milk</div>
+    <div id="kat">Kitkat</div>
+    <div id="star">5 Star</div>
+</body>
+</html>

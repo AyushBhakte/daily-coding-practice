@@ -1,0 +1,103 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation</title>
+</head>
+
+<body>
+
+    <h1 id="heading">Welcome to My Web Page</h1>
+
+    <p id="para">
+        This is the first paragraph.
+    </p>
+
+    <p class="description">
+        This is the second paragraph.
+    </p>
+
+    <p class="description">
+        This is the third paragraph.
+    </p>
+
+    <div id="box">
+        <h2>DOM Manipulation</h2>
+        <p>We are learning DOM methods.</p>
+    </div>
+
+    <button onclick="performOperation()">Perform Operation</button>
+
+    <script>
+
+        function performOperation() {
+
+            // 1. getElementById()
+            let heading = document.getElementById("heading");
+
+            // GET content using innerText
+            console.log("Heading Text:", heading.innerText);
+
+            // SET content using innerText
+            heading.innerText = "DOM Manipulation Example";
+
+
+            // 2. getElementsByClassName()
+            let descriptions = document.getElementsByClassName("description");
+
+            console.log("First Description:", descriptions[0].innerText);
+
+            // Change the first paragraph
+            descriptions[0].innerText = "Text changed using getElementsByClassName()";
+
+
+            // 3. getElementsByTagName()
+            let paragraphs = document.getElementsByTagName("p");
+
+            console.log("Number of paragraphs:", paragraphs.length);
+
+            // Change font size of all paragraphs
+            for (let i = 0; i < paragraphs.length; i++) {
+                paragraphs[i].style.fontSize = "20px";
+            }
+
+
+            // 4. querySelector()
+            let box = document.querySelector("#box");
+
+            console.log("Box Content:", box.innerText);
+
+            // Change background color
+            box.style.backgroundColor = "lightblue";
+
+
+            // 5. querySelectorAll()
+            let allDescriptions = document.querySelectorAll(".description");
+
+            // Change font size of all elements having description class
+            allDescriptions.forEach(function(element) {
+                element.style.fontSize = "25px";
+            });
+
+
+            // 6. innerHTML
+            let headingBox = document.getElementById("box");
+
+            // SET content using innerHTML
+            headingBox.innerHTML =
+                "<h2>DOM Method Completed</h2>" +
+                "<p><strong>Background color and font size changed.</strong></p>";
+
+
+            // 7. Change body background color
+            document.body.style.backgroundColor = "lightyellow";
+
+        }
+
+    </script>
+
+</body>
+</html>
+```

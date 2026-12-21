@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Objcets in JS</title>
+</head>
+<body>
+    <h1>Event Objects In JS</h1>
+    <!-- <button id="btn">Click Here</button> -->
+     <button onclick="handleEvent(event)">Java</button>
+     <button onclick="handleEvent(event)">Python</button>
+     <button onclick="handleEvent(event)">React</button>
+
+    <input type="text" placeholder="Enter Your Text Here" id ="input">
+    <p id="para"></p>
+
+
+<script>
+ function handleEvent(event) {
+            alert(`You Clicked on ${event.target.innerText} button`);
+        }
+
+        document.getElementById('input')
+            .addEventListener('keyup', (event) => {
+                document.getElementById('para').innerHTML =
+                    `You pressed <strong>${event.key}</strong> on keyboard`;
+            });
+        //.innerText=event.target.value
+        //})
+        // document.getElementById('btn').addEventListener('click',(event)=>{
+        //     console.log(event);
+        //     console.log(event.type);
+        //     console.log(event.target);
+            
+        // })
+    </script>
+</body>
+</html>

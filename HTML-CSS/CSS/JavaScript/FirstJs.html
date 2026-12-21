@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Js</title>
+</head>
+<body>
+    <h1>Fundamentals of java Script</h1>
+    <script>
+        // Variables (We will see let and const in Es6 topic)
+            var name = "Bunty"
+        // Output Methods
+        alert(" Welcome " +name+ " to Javascript ")
+        document.write("Good Morning",name,"<br>")
+        console.log("This message is rpinted with the help of console.log method")
+
+        //Data Types and Hosting Concept
+        document.write("Value of Var is",variable,"<br>")        
+        var variable = true;
+        document.write("value of Var is ", variable)
+
+        //User Input
+        /*var userInput = prompt("Enter Your Name ");
+        document.write("Welcome",userInput, "in kaliyug ")*/
+
+        var num1 = Number(prompt("Enter First Number"));
+        var num2 = Number(prompt("Enter Second Number"));
+        document.write("Addition of Given Number is "+(num1+num2)+"<br>");
+        document.write("Type of num1 "+typeof(num1))
+        
+        // Difference between == and ===
+//1st case
+        var a=2;
+        var b="2";
+
+        if (a==b ) {
+            document.write("Same Value -> Condition is true" +"<br>");
+        }
+        else{
+            document.write("Wrong Value -> Condition is false")
+            
+        }
+        
+//2 case
+        var a=2;
+        var b="2";
+
+        if (a===b) {
+            document.write("Same Value -> Condition is true")
+        }
+        else{
+            document.write("Wrong Value -> Condition is false")
+            
+        }
+    </script>
+</body>
+</html>

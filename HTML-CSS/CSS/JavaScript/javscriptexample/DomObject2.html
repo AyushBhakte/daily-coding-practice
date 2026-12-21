@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: gold;
+            font-style: cursive;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Learning DOM Methods for manipulating Html Doc</h1>
+    <p id="firstPara" hidden>First paragraph</p>
+        <p class="para">Second paragraph</p>
+            <p class="para">Third paragraph</p>
+            <script>
+            // //    let p = document.getElementBytagName("p");
+            // //    console.log(p[2].innerText);
+            
+            // let p = document.querySelector("#firstPara");//.style.color="blue"
+            // console.log(p)
+            // p.style.backgroundColor="red"    
+            // p.style.color="white"
+            // p.style.fontSize="50px"
+            // p.style.textAlign="center"
+
+            // let paragraph = document.querySelectorAll(".para");
+            // //  console.log(paragraph[0].innerText)
+            // paragraph[0].style.fontSize="40px";
+
+
+
+            let p = document.getElementById("firstpara").innerText;
+            let p1 = document.getElementById("para").innerText;
+             document.getElementById("result").innerText=p+p1;
+             document.write(p1)
+             
+            </script>
+</body>
+</html>

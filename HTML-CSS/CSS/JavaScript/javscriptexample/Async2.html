@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Async in JS</h1>
+    <script>
+    //     async function number() {
+    //         return 10;
+    //      }
+    //     // console.log(number());
+        
+    //     number().then((result)=>
+    // {
+    //     console.log(result);
+        
+    // });
+
+
+    // async function greet(result) {
+    //     return "Good Morning";
+    // }
+    // greet().then((result)=>{
+    //     console.log(result);
+        
+    // })
+
+
+async function car() {
+    return {
+        id: 1,
+        name: `BMW MS`,
+        color: "Blue"
+    };
+}
+
+car().then(result => {
+    document.write(result.id + `<br>`);
+    document.write(result.name + `<br>`);
+    document.write(result.color);
+});
+
+    async function check() {
+        throw new Error("Error Occured")
+    }
+
+    check().catch(error=>console.log(error))
+    
+    async function checkelegibility(age) {
+        if(age>=18){
+            return "Eligible to vote"
+        }
+        else{
+            throw "Not Eligible"
+        }
+    }
+
+    checkelegibility(20)
+    .then(result=>{console.log(result)
+    })
+    .catch(error=>console.error(error)
+    )
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Window Events</h1>
+    <p id="size"></p>
+    <div style="height: 2000px; background-color: red;"></div>
+    <p id="scrollEvent"></p>
+    <script>
+        window.addEventListener('resize',()=>{
+            document.getElementById("size").innerText = 
+                           `Widht : ${window.innerWidth},
+                            Height : ${window.innerHeight}`
+                            
+        })
+        window.addEventListener('scroll',()=>{
+            document.getElementById("scrollEvent").innerText = 
+                                        `Scroll Position : ${window.scrollY}`
+                            
+        })
+    </script>
+</body>
+</html>

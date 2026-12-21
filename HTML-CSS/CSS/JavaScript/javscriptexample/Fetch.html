@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Method</title>
+</head>
+<body>
+    <h1>Fetch</h1>
+    <button onclick="getUsers()">Fetch Users</button><br><br>
+    <table border="2">
+        <thead style="background-color: aquamarine;">
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="userData" style="font-family: cursive; background-color: bisque;"></tbody>
+    </table>
+
+
+    <script>
+        function getUsers() {
+          let response = fetch("https://jsonplaceholder.typicode.com/users")
+            .then(response=>response.json());
+
+            
+            response
+            .then(users=>{
+                let rows ="";
+
+                users.forEach(user =>{
+                    rows +=`
+                    <tr>
+                        <td>${user.id}</td>
+                        <td>${user.name}</td>
+                        <td>$${user.email}</td>    
+                    </tr>
+                    `
+                });
+                document.getElementById('userData').innerHTML=rows
+            })
+            .catch(error=>{
+                console.log(error);
+            });
+        }
+
+        getUsers();
+    </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form Events</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form id="myForm" onsubmit="submitForm(event)">
+
+        Name:
+        <input type="text" id="name"
+               oninput="handleEvent(event)">
+        <br><br>
+
+        Email:
+        <input type="email" id="email"
+               onchange="handleEvent(event)">
+        <br><br>
+
+        Age:
+        <input type="number" id="age"
+               onblur="handleEvent(event)">
+        <br><br>
+
+        City:
+        <input type="text" id="city"
+               onfocus="handleEvent(event)">
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <h3>Student Details</h3>
+    <p id="result"></p>
+
+    <script>
+
+        function handleEvent(event) {
+            console.log(
+                "Event:", event.type,
+                "Field:", event.target.id,
+                "Value:", event.target.value
+            );
+        }
+
+        function submitForm(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let age = document.getElementById("age").value;
+            let city = document.getElementById("city").value;
+
+            // Validation
+            if (name.trim() === "" ||
+                email.trim() === "" ||
+                age.trim() === "" ||
+                city.trim() === "") {
+
+                alert("Please fill all fields!");
+                return;
+            }
+
+            // Confirmation popup
+            let answer = confirm("Do you want to submit?");
+
+            if (answer === true) {
+
+                document.getElementById("result").innerHTML =
+                    "Name: " + name + "<br>" +
+                    "Email: " + email + "<br>" +
+                    "Age: " + age + "<br>" +
+                    "City: " + city;
+
+            } else {
+
+                event.target.reset();
+
+                document.getElementById("result").innerHTML = "";
+            }
+        }
+
+    </script>
+
+</body>
+</html>

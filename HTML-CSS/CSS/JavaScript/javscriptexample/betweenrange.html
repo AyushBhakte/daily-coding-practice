@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Between Range</title>
+</head>
+<body>
+    <!-- <script>
+        let input=Number(prompt("Take a input number : "));
+        for (let i = 0; i<input; i++) {
+            document.write(i+"<br>");
+
+        }
+
+    </script> -->
+
+    <script>
+        let input = Number(prompt("Take the input Number : "))
+        for (let i = 0; i <= input; i++) {
+           
+            if (i%3==0 & i%5==0) {
+            document.write("FizzBuzz" + "<br>");
+     
+            }
+            else if (i%5==0) {
+                document.write("Buzz"+ "<br>");
+
+            }
+
+            else if (i%3==0) {
+                document.write("Fizz"+ "<br>");
+
+            }
+            else{
+                
+              document.write(i + "<br>");
+
+            
+            }
+            
+        }
+    </script>
+</body>
+</html>

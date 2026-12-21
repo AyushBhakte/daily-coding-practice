@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sports Personalities</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-card">
+	<h1>Enter Player's Details</h1>
+	
+	<form action="Save.jsp" method="post">
+	
+	<label for="pname">Enter Player Name</label>
+	<input type="text" name="pname" required><br></br>
+	
+	<label for="game">Enter Player's Game</label>
+	<input type="text" name="game" required><br></br>
+	
+	<label for="num">Enter Jersey Number</label>
+	<input type="number" name="num" min="1" required><br></br>
+	
+	<label for="age">Enter Player's Age</label>
+	<input type="number" name="age" min="1" required><br></br>
+	
+	<label for="achmnt">Enter Player's Achievement</label>
+	<input type="text" name="achmnt" required><br></br>
+	
+	<button type="submit">Submit</button><br></br>
+</form>
+	
+	<button class="show-player-btn">
+    <a href="ShowPlayers.jsp">Show Player Details</a>
+	</button>
+</div>	
+</body>
+</html>

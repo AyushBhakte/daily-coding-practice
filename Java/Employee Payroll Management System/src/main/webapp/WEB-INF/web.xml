@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+    xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+    http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+    version="4.0">
+
+    <display-name>Employee Payroll Management System</display-name>
+
+
+    <!-- Global Database Configuration -->
+
+    <context-param>
+        <param-name>dbUrl</param-name>
+        <param-value>jdbc:mysql://localhost:3306/payrolldb</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>dbUser</param-name>
+        <param-value>root</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>dbPassword</param-name>
+        <param-value>root</param-value>
+    </context-param>
+
+
+    <!-- Register payroll.jsp as a JSP servlet -->
+
+    <servlet>
+        <servlet-name>payroll</servlet-name>
+        <jsp-file>/payroll.jsp</jsp-file>
+
+        <!-- Default Tax Rate -->
+
+        <init-param>
+            <param-name>taxRate</param-name>
+            <param-value>0.15</param-value>
+        </init-param>
+    </servlet>
+
+
+    <servlet-mapping>
+        <servlet-name>payroll</servlet-name>
+        <url-pattern>/payroll</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Welcome Page -->
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>

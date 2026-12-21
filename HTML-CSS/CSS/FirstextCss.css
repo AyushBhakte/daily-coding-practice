@@ -1,0 +1,16 @@
+/*External CSS*/
+
+div{
+    border: 2px solid black;
+    height: 300px;
+    width:300px;
+    float: inline-start;
+    font-size: medium; 
+    font-weight: lighter;       
+    font-style: italic; 
+
+}
+
+ h4 {
+    color: red;
+ }

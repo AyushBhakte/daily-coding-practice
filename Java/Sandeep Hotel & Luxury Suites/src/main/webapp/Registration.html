@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Hotel - Guest Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="brand">
+            <i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i>
+            <span>Sandeep</span> Hotel
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+            <li><a href="Registration.html" class="active"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+            <li><a href="rooms.html"><i class="fa-solid fa-bed"></i> Rooms and Suites</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Auth Centered Wrapper -->
+    <div class="auth-wrapper" style="background-image: url('images/hotel_hero.jpg'); background-size: cover; background-position: center; position: relative;">
+        <div class="hero-overlay"></div>
+        
+        <div class="auth-card" style="z-index: 10;">
+            <div class="auth-header">
+                <div style="font-size: 2.5rem; color: var(--accent-gold); margin-bottom: 0.5rem;">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <h2>Register Yourself</h2>
+                <p>Join Sandeep Hotel Rewards and Exclusive Booking</p>
+            </div>
+
+            <!-- Form posting to RegisterServlet -->
+            <form action="register" method="post">
+                <div class="form-group">
+                    <label for="username"><i class="fa-solid fa-user-tag"></i> Desired Username</label>
+                    <input type="text" id="username" name="username" class="form-control" placeholder="Choose a unique username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+                    <input type="password" id="password" name="password" class="form-control" placeholder="Create strong password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fa-solid fa-user-check"></i> Complete Registration
+                </button>
+            </form>
+
+            <div style="text-align: center; margin-top: 1.75rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.25rem;">
+                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                    Already registered? 
+                    <a href="index.html" style="font-weight: 600;">Sign in to your account</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sandeep Hotel and Luxury Suites. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# React / Node
+node_modules/
+dist/
+
+# Java generated files
+bin/
+target/
+build/
+*.class
+
+# IDE files
+.metadata/
+.sts4/
+.settings/
+
+# Private environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Bundled tools
+.tools/

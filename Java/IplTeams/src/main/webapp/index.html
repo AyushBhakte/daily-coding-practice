@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>IPL</title>
+</head>
+<body>
+	<h1>Add IPL Team team</h1>
+	<form action="insert-team" method="post">
+
+		<label for="tname">Team Name :</label> 
+		<input type="text" name="tname"><br><br> 
+		<label for="trophies">Trophies Won :</label> 
+		<input
+			type="text" name="trophies"><br> <br> <label
+			for="player">Best Player :</label> 
+			<input type="text" name="player"><br><br>
+
+		<button type="submit">add team</button>
+
+	</form>
+	<br>
+	
+	<form action="get-team" method="get">
+		<button type="submit">Show All Teams</button>
+	</form>
+</body>
+</html>

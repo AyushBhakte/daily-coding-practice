@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Method</title>
+</head>
+<body>
+    <h1>Fecth Method in Js</h1>
+    <button onclick="getPhotos()">Fetch Photos</button> <br> <br>
+    <div id="photos"></div>
+    <script>
+        function getPhotos(){
+          let response =  fetch("https://jsonplaceholder.typicode.com/photos")
+            .then(response=> response.json())
+            .catch(error => console.log(error))
+   
+            response
+                .then(photos=>{
+                    let output ="";
+                    photos.forEach(photo => {
+                        output +=`
+                        
+                            <h3>${photo.title}</h3>  
+                            <p>${photo.id}</p> 
+                            <img src="${photo.thumbnailUrl}" alt="${photo.title}"> 
+                            <hr>
+                        `
+                    });
+                document.getElementById('photos').innerHTML=output
+                })
+                .catch(error=>{
+                    console.log(error)
+                })
+        }       
+    </script>   
+    
+</body>
+</html>

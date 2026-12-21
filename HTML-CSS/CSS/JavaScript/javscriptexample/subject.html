@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best OF 5 Marks</title>
+</head>
+<body>
+    <script>
+        let m1 = Number(prompt("Enter English Mark"));
+        let m2 = Number(prompt("Enter Math Mark"));
+        let m3 = Number(prompt("Enter Science Mark"));
+        let m4 = Number(prompt("Enter Hindi Mark"));
+        let m5 = Number(prompt("Enter Marathi Mark"));
+        let m6 = Number(prompt("Enter SocialScience Mark"));
+
+        let total = m1+m2+m3+m4+m5+m6;
+
+        let lowest = m1;
+
+        if(m2<lowest){
+            lowest=m2;
+        }
+
+        if(m3<lowest){
+            lowest=m3;
+        }
+        
+        if(m4<lowest){
+            lowest=m4;
+        }
+        
+        if(m5<lowest){
+            lowest=m5;
+        }
+        
+        if(m6<lowest){
+            lowest=m6;
+        }
+
+        let bestof5 = total-lowest;        
+        let percentage = bestof5 /5 ;
+
+        document.write("Best of 5 Total Marks =" +bestof5+"<br>");
+        document.write("Percentage = "+percentage+"%");
+    </script>
+
+</body>
+</html>

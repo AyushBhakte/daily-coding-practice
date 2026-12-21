@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+<body>
+    <h1>First Promise Program</h1>
+
+    <script>
+    //     let promise = new Promise((resolve, reject) => {
+    //         let isTaskCompleted = true;
+
+    //         if (isTaskCompleted) {
+    //             resolve("Task has been executed successfully");
+    //         } else {
+    //             reject("An error occurred while executing the task");
+    //         }
+    //     });
+    //    // console.log(promise);
+
+    //     let promise1 = new Promise((resolve,reject)=>{
+    //         setTimeout(()=>{
+    //             resolve("Data Fetched successfully")
+    //         },2000);
+    //     });
+    //         // console.log("Data fetching in progress.......");
+    //         // promise1.then((result)=>{
+    //         //     console.log(result);
+                
+    //         // })
+            
+
+            let promise2 = new Promise((resolve,reject)=>{
+                let age = Number(prompt("Enter Your Age : "))
+
+                if(age>=18){
+                    resolve("you are eligible to Vote")
+                }
+                else{
+                    reject("You are too small to vote,grow up kid!!!!!")
+                }
+            })
+
+            promise2
+            .then((result)=>{
+                console.log(result);
+                
+            })
+            .catch((error)=>{
+                console.log(error);
+                
+            })
+            .finally(()=>{
+                console.log(`Voting will start within 2 days`);
+                
+            })
+    </script>
+</body>
+</html>

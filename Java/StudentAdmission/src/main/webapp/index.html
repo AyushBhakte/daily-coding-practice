@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Admission Form</title>
+</head>
+<body>
+	<h1>Student Admission form</h1>
+	<form action="student-admission"method="post">
+	<label for="sname">Student Name</label>
+	<input type="text" name="sname"><br>
+	
+	<label for="batch">Choose preferred batch</label>
+	<input type="radio" name="batch" value="Online">Online
+	<input type="radio" name="batch" value="offline">Offline<br>
+	
+	<p>Choose Preferred Subject</p>
+	<select name="subject">
+		<option value="core java">Core java</option>
+		<option value="advance java">Advance java</option>
+		<option value="frontend">FrontEnd</option>
+	</select>
+	 
+	 <p>Choose Electives</p>
+
+	 <label for="e1">Python</label>
+	 <input type="checkbox" id="e1" name="elective" value="Python"><br>	 
+
+	 <label for="e2">MongoDB</label>
+	 <input type="checkbox" id="e2" name="elective" value="MongoDB"><br>	 
+	 
+
+	 <label for="e3">Next.js</label>
+	 <input type="checkbox" id="e3" name="elective" value="Next.js"><br>
+	 
+	 <button type="submit">Submit</button>	 
+
+		 	 
+	</form>
+</body>
+</html>

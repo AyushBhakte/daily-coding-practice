@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callbacks in JS</title>
+</head>
+<body>
+    <h1>Callbacks in JS</h1>
+    <script>
+        // function greet() {
+        //    // console.log("Good Morning");
+        //     return "Good Morning";
+        // }
+        // function executeCallback(Callback) {
+        //     console.log("Hello");
+            
+        //     //Callback();
+        
+        //     console.log(Callback());
+            
+        // }
+        // //greet();
+        // executeCallback(greet);
+        // executeCallback(greet());
+        
+        function result(sum) {
+            console.log(`Addition of number is ${sum}`);
+            
+        }
+
+        function addition(a,b,Callback) {
+            let sum = a+b;
+            Callback(sum)
+        }
+
+        addition(10,20,result);
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Await in JS</h1>
+    <script>
+        // async function display() {
+           
+        //     console.log(`Hello Everyone Welcome to Async programming`);
+           
+        //     let result = await Promise.resolve("Let's See Await in JS")
+           
+        //     console.log(result);
+           
+        //     console.log(`BYEE`);
+            
+            
+        // }
+        // display();
+
+        function Getresult() {
+            return new Promise((resolve)=>{
+                setTimeout(()=>{
+                    resolve(`Result Declared`)
+                },3000)
+            })
+        }
+
+        async function displayResulr() {
+            console.log("Start");
+            let result = await Getresult();
+            console.log(result);
+            console.log("End");
+            
+            
+        }
+        displayResulr();
+
+        console.log(`Outside Async Function`)
+        
+    </script>
+</body>
+</html>
